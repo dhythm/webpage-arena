@@ -1,0 +1,15 @@
+{
+  "id": "gpt-suirei",
+  "title": "翠嶺 SUIREI",
+  "tagline": "静けさに、心ほどける。",
+  "type": "inn",
+  "model": "GPT",
+  "tool": "Codex",
+  "promptPath": null,
+  "promptNotes": "リポジトリのお題を使わずに制作。業種を自由に選ぶ依頼を受け、奥飛騨の温泉宿を企画した。制作の経緯は作品フォルダの README に記載。",
+  "created": "2026-12-13",
+  "thumbnail": "thumb.webp",
+  "legacy": false,
+  "externalOrigins": [],
+  "making": "unknown"
+}

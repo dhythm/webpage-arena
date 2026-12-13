@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#10251f">
+  <meta name="description" content="岐阜県、奥飛騨温泉郷。渓流に寄り添う全八室の湯宿、翠嶺。森を望む露天風呂と、飛騨の旬を味わう山里の会席。架空の温泉宿のコンセプトサイトです。">
+  <title>翠嶺 SUIREI ｜ 奥飛騨温泉郷</title>
+  <link rel="icon" href="assets/crest.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/Shippori.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/Medium.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="booking.css">
+  <script src="booking.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="crest" viewBox="0 0 64 64">
+        <clipPath id="disk"><circle cx="32" cy="32" r="29.6"/></clipPath>
+        <circle cx="32" cy="32" r="29.6" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <circle cx="33" cy="16.5" r="4.3" fill="currentColor"/>
+        <g clip-path="url(#disk)" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
+          <path d="M0 34Q9 33 21 20Q31 30 41 34T65 35 M0 39Q12 37 21 27Q29 35 41 39T64 40 M0 44Q14 41 21 34Q31 42 43 45T66 45 M0 49Q14 47 21 41Q34 51 60 52 M5 54Q16 53 21 48Q29 54 49 58 M12 60Q19 58 21 55L31 63"/>
+          <path d="M30.8 28.4Q40 23 46 16Q54 26 64 29 M36.2 31.8Q42 28 46 23Q54 31 64 34 M42 34.3L46 30L53 36"/>
+        </g>
+      </symbol>
+      <symbol id="booking-icon" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.35">
+          <path d="M3.1 5.1h17.8v15.7H3.1zM7.5 2.2V8m9-5.8V8M3 10h18"/>
+          <path d="M7 13.6h1.7m2.4 0h1.7m2.4 0h1.7M7 17.2h1.7m2.4 0h1.7"/>
+        </g>
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.2" d="M2 12h19m-7-7 7 7-7 7"/></symbol>
+      <symbol id="long-arrow" viewBox="0 0 55 14"><path fill="none" stroke="currentColor" stroke-width="1" d="M0 8h53l-8-6"/></symbol>
+      <symbol id="diagonal" viewBox="0 0 20 20"><path stroke="currentColor" fill="none" stroke-width="1.2" d="M3.5 16.5 16.5 3.5M5.8 3.5h10.7v10.7"/></symbol>
+      <symbol id="squares" viewBox="0 0 20 20"><path d="M1.5 1.5h6.4v6.4H1.5zM12 1.5h6.4v6.4H12zM1.5 12h6.4v6.4H1.5zM12 12h6.4v6.4H12z" fill="none" stroke="currentColor" stroke-width="1.2"/></symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="m4 4 16 16M20 4 4 20" stroke="currentColor" stroke-width="1.2"/></symbol>
+    </defs>
+  </svg>
+  <a href="#main" class="skip" data-en="Skip to content">本文へ移動</a>
+  <header id="header">
+    <a class="brand" href="#top" aria-label="翠嶺 SUIREI">
+      <svg aria-hidden="true"><use href="#crest"/></svg>
+      <span><b lang="ja">翠嶺</b><em>SUIREI</em></span>
+    </a>
+    <nav class="navigation" aria-label="メインメニュー" data-label="Main menu">
+      <a href="#about" data-en="Our Ryokan">翠嶺について</a>
+      <a href="#rooms" data-en="Rooms">客室</a>
+      <a href="#onsen" data-en="Hot Springs">温泉</a>
+      <a href="#dining" data-en="Dining">お料理</a>
+      <a href="#access" data-en="Access">アクセス</a>
+    </nav>
+    <div class="utility">
+      <div class="language">
+        <button lang="ja" aria-label="日本語" aria-pressed="true" data-lang="ja">JP</button>
+        <i></i>
+        <button lang="en" aria-label="English" aria-pressed="false" data-lang="en">EN</button>
+      </div>
+      <button class="reserve" data-book>
+        <svg aria-hidden="true"><use href="#booking-icon"/></svg>
+        <span data-en="Book a stay">宿泊予約</span>
+        <svg aria-hidden="true"><use href="#diagonal"/></svg>
+      </button>
+      <button class="menu-toggle" aria-label="メニューを開く" data-label="Open menu" aria-controls="menu" aria-haspopup="dialog"><i></i><i></i></button>
+    </div>
+  </header>
+  <dialog id="menu" aria-label="メニュー" data-label="Menu">
+    <div class="menu-head"><div class="brand"></div><button class="circle dismiss" aria-label="閉じる" data-label="Close"><svg><use href="#close"/></svg></button></div>
+    <nav></nav>
+    <div class="menu-foot"></div>
+  </dialog>
+  <main id="main">
+    <section class="hero" id="top" aria-label="翠嶺の風景" data-label="Scenes of Suirei" aria-roledescription="carousel">
+      <div class="scenes" aria-hidden="true">
+        <picture class="scene active">
+          <source media="(max-aspect-ratio: 11/10)" srcset="assets/suirei-mobile.webp">
+          <img class="cover" src="assets/suirei.webp" alt="" fetchpriority="high">
+        </picture>
+        <picture class="scene"><img class="cover" src="assets/keiryu.webp" alt="" fetchpriority="low"></picture>
+        <picture class="scene"><img class="cover" src="assets/bath.webp" alt="" fetchpriority="low"></picture>
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span data-en="Okuhida, Japan">岐阜・奥飛騨温泉郷</span></p>
+        <h1 aria-live="polite" aria-atomic="true"><span>静けさに、</span><span>心ほどける。</span></h1>
+        <a class="explore text-link" href="#about"><span>翠嶺を知る</span><svg aria-hidden="true"><use href="#long-arrow"/></svg></a>
+      </div>
+      <div class="hero-base">
+        <div class="slide-nav">
+          <button class="circle prev" aria-label="前の風景" data-label="Previous scene"><svg><use href="#arrow"/></svg></button>
+          <button class="circle next" aria-label="次の風景" data-label="Next scene"><svg><use href="#arrow"/></svg></button>
+          <div class="counter" aria-hidden="true"><span>01</span><i></i><span>03</span></div>
+        </div>
+        <a href="#about" class="scroll" aria-label="下へスクロール" data-label="Scroll down">Scroll<i></i></a>
+        <button class="sound" aria-label="渓流の環境音" data-label="Forest and river sounds" aria-pressed="false">
+          <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          <span>Sound <b>Off</b></span>
+        </button>
+        <audio loop preload="none" src="assets/stream.mp3"></audio>
+      </div>
+    </section>
+
+    <section class="story paper" id="about">
+      <div class="story-picture" data-reveal>
+        <img class="cover" src="assets/arrival.webp" alt="木々の中庭を望む翠嶺の渡り廊下" data-alt="The cedar walkway beside the inner garden" loading="lazy" width="944" height="1180">
+        <span class="vertical-note">Suirei &nbsp; / &nbsp; Okuhida, Japan</span>
+      </div>
+      <div class="story-text" data-reveal>
+        <div class="story-intro">
+          <p class="chapter">Our Ryokan</p>
+          <h2><span data-en="Eight rooms,">渓流に寄り添う、</span><span data-en="deep in the valley.">八室の湯宿。</span></h2>
+          <span class="seal" aria-hidden="true">翠<br>嶺</span>
+        </div>
+        <div class="story-body">
+          <p class="prose"><span data-en="Beyond the last bend in the road, the sound of the river reaches you first.">北アルプスの麓、奥飛騨。<br>山道を抜けると、川の音が迎えてくれます。</span><span data-en="Leave your shoes at the door. Settle in by the window with a pot of tea and watch the last light drift across the moss.">湯上がりに、窓辺でお茶をひとくち。<br>苔むした岩をゆっくりと渡る西日を、<br>ただ眺めて過ごす午後。</span><span data-en="Here in the foothills of the Japanese Alps, the valley keeps its own time.">ここでは、山の時間が流れています。</span></p>
+          <button class="text-link gallery-link" data-photos="0"><svg aria-hidden="true"><use href="#squares"/></svg><span data-en="Photo gallery">フォトギャラリー</span><svg aria-hidden="true"><use href="#long-arrow"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="rooms" id="rooms">
+      <div class="room-copy" data-reveal>
+        <p class="chapter">Guest Rooms</p>
+        <h2 data-en="A private view">客室</h2>
+        <div class="tabs" role="tablist" aria-label="客室タイプ" data-label="Room type">
+          <button role="tab" id="tab0" aria-controls="room-info" aria-selected="true" data-en="Keiryu">渓流の間</button>
+          <button role="tab" id="tab1" aria-controls="room-info" aria-selected="false" tabindex="-1" data-en="Mori">森の間</button>
+          <button role="tab" id="tab2" aria-controls="room-info" aria-selected="false" tabindex="-1" data-en="Tsuki">月の間</button>
+        </div>
+        <div id="room-info" role="tabpanel" aria-labelledby="tab0">
+          <p class="prose"></p>
+          <p class="room-spec"></p>
+          <button class="text-link" data-book="keiryu"><span data-en="Check availability">この客室の空室をみる</span><svg aria-hidden="true"><use href="#long-arrow"/></svg></button>
+        </div>
+      </div>
+      <button class="room-photo" data-photos="2" aria-label="客室の写真を拡大" data-label="Enlarge room photo">
+        <img loading="lazy" src="assets/keiryu.webp" class="cover current" alt="">
+        <img loading="lazy" src="assets/mori.webp" class="cover" alt="">
+        <img loading="lazy" src="assets/tsuki.webp" class="cover" alt="">
+        <span class="circle expand" aria-hidden="true">＋</span>
+      </button>
+    </section>
+
+    <section class="onsen" id="onsen">
+      <img loading="lazy" src="assets/bath.webp" class="cover" alt="朝霧に包まれる山々を望む露天風呂" data-alt="Morning mist over the mountains and the outdoor bath">
+      <div class="feature" data-reveal>
+        <p class="chapter">Hot Springs</p>
+        <h2 data-en="Above the mist">雲を見送る、朝の湯。</h2>
+        <p class="prose" data-en="Watch the cedars appear, one by one, as the mist lifts. At the edge of the terrace, the open-air bath looks straight into the valley.">湯けむりの向こう、朝霧の晴れ間に現れる杉の木立。<br>谷にせり出す露天風呂に、山の湯がこんこんと注ぎます。</p>
+        <button class="text-link" data-details="bath"><span data-en="Bathing guide">温泉のご案内</span><svg aria-hidden="true"><use href="#long-arrow"/></svg></button>
+      </div>
+    </section>
+
+    <section class="dining paper" id="dining">
+      <div class="feature" data-reveal>
+        <p class="chapter">Dining</p>
+        <h2><span data-en="A taste of">飛騨の山里を、</span><span data-en="the Hida hills">ひと皿ずつ。</span></h2>
+        <p class="prose" data-en="Charcoal-seared Hida beef, river fish and wild greens. Our evening kaiseki follows the brief seasons of the valley, served slowly in a private dining room.">炭火で香ばしく焼き上げた飛騨牛。<br>清流で育った岩魚に、ほろ苦い山菜。<br>移ろう山の旬を、一品ずつお席へお届けします。</p>
+        <button class="text-link" data-details="dining"><span data-en="View a seasonal menu">ある日のお献立</span><svg aria-hidden="true"><use href="#long-arrow"/></svg></button>
+      </div>
+      <button data-reveal class="dish" data-photos="6" aria-label="お料理の写真を拡大" data-label="Enlarge dining photo">
+        <img class="cover" loading="lazy" width="880" height="1100" src="assets/kaiseki.webp" alt="飛騨牛の炭火焼き" data-alt="Charcoal-grilled Hida wagyu">
+        <span class="circle expand" aria-hidden="true">＋</span>
+      </button>
+    </section>
+
+    <section class="access paper" id="access">
+      <div class="access-head" data-reveal>
+        <p class="chapter">Access</p>
+        <h2 data-en="The journey to Suirei">アクセス</h2>
+        <p class="place" data-en="Fukuji Onsen, Okuhida, Takayama, Gifu, Japan">岐阜県高山市　奥飛騨温泉郷 福地温泉</p>
+      </div>
+      <img class="painting" src="assets/hida.webp" loading="lazy" width="1438" height="599" alt="">
+      <div class="routes" data-reveal>
+        <details>
+          <summary><span data-en="By train and bus">電車・バスでお越しの方</span></summary>
+          <p data-en="From JR Takayama Station, walk to the adjacent Nohi Bus Center. Take the Shin-Hotaka Ropeway bus to Fukuji Onsen, approximately 70 minutes. The inn is a five-minute walk from the stop.">JR高山駅に隣接する高山濃飛バスセンターから、新穂高ロープウェイ行きに乗車。約70分の「福地温泉」下車、徒歩約5分です。</p>
+        </details>
+        <details>
+          <summary><span data-en="By car">お車でお越しの方</span></summary>
+          <p data-en="Allow about 80 minutes from Matsumoto Interchange via Route 158, or 70 minutes from Takayama Interchange. Parking is complimentary. Winter tires are essential during the snow season.">松本ICより国道158号、安房トンネルを経由して約80分。高山ICからは平湯温泉を経由して約70分。無料駐車場をご用意しています。冬季はスタッドレスタイヤを装着のうえお越しください。</p>
+        </details>
+        <details>
+          <summary><span data-en="Arrival and departure">チェックイン・チェックアウト</span></summary>
+          <p data-en="Check in between 3 and 6 pm and check out by 11 am. We can keep your luggage if you arrive before your room is ready.">チェックインは15時から18時まで、チェックアウトは翌朝11時までです。早めにご到着の場合、お荷物をフロントにてお預かりします。</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-head">
+      <a class="brand" href="#top" aria-label="翠嶺 SUIREI"></a>
+      <nav></nav>
+      <button class="reserve" data-book></button>
+    </div>
+    <div class="footer-base">
+      <p>© SUIREI Ryokan <span data-en="A fictional ryokan concept site">架空の温泉宿のコンセプトサイトです</span></p>
+      <a href="#top" class="circle" aria-label="ページの先頭へ" data-label="Back to top"><svg><use href="#arrow"/></svg></a>
+    </div>
+  </footer>
+
+  <dialog id="gallery" aria-label="フォトギャラリー" data-label="Photo gallery">
+    <div class="gallery-head"><span>Suirei &nbsp; / &nbsp; Gallery</span><button class="circle dismiss" aria-label="閉じる" data-label="Close"><svg><use href="#close"/></svg></button></div>
+    <div class="stage"><img alt=""></div>
+    <div class="gallery-controls">
+      <button class="circle prev" aria-label="前の写真" data-label="Previous photo"><svg><use href="#arrow"/></svg></button>
+      <div aria-live="polite"><p></p><small></small></div>
+      <button class="circle next" aria-label="次の写真" data-label="Next photo"><svg><use href="#arrow"/></svg></button>
+    </div>
+  </dialog>
+  <dialog id="details" class="paper" aria-labelledby="detail-title">
+    <button class="circle dismiss" aria-label="閉じる" data-label="Close"><svg><use href="#close"/></svg></button>
+    <p class="chapter"></p>
+    <h2 id="detail-title"></h2>
+    <dl></dl>
+    <p class="prose"></p>
+  </dialog>
+</body>
+</html>
